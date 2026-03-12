@@ -37,7 +37,7 @@ body {
 }
 
 /* Секция-герой (большой баннер с призывом к действию) */
-.hero {
+.hero-section {
     text-align: center;
     padding: 60px 20px;
     background-color: #444;
@@ -51,14 +51,14 @@ body {
 }
 
 /* Подзаголовок / текст в секции-герое */
-.hero-subtitle {
+.hero-text {
     font-size: 20px;
     margin-bottom: 15px;
     font-weight: normal;
 }
 
 /* Секция "О нас" */
-.about {
+.about-section {
     padding: 40px;
     text-align: center;
     background-color: white;
@@ -103,7 +103,7 @@ body {
 }
 
 /* --- Секция "Портфолио" --- */
-.portfolio {
+.portfolio-section {
     padding: 40px;
     text-align: center;
 }
@@ -117,12 +117,12 @@ body {
 }
 
 /* Карточка проекта (опционально, если нужны общие стили для карточки) */
-.project-card {
+.portfolio-item {
     max-width: 300px;
 }
 
 /* Изображение внутри карточки портфолио */
-.project-image {
+.portfolio-item img {
     width: 100%;
     max-width: 300px;
     border-radius: 10px;
@@ -154,13 +154,13 @@ body {
 }
 
 /* Ссылки в блоке контактов */
-.contact-link {
+.footer-section {
     color: #ff9800;
     text-decoration: none;
 }
 
 /* Форма обратной связи (вертикальный flex) */
-.contact-form {
+.contact-info {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -169,7 +169,7 @@ body {
 }
 
 /* Текстовые поля формы (input и textarea) */
-.form-input {
+.contact-form {
     width: 80%;
     max-width: 400px;
     padding: 10px;
